@@ -49,7 +49,7 @@ int lomuto_partition(int *array, size_t size, int low, int high)
 	}
 
 	border = border + 1;
-	if (border != high)
+	if (array[border] != array[high])
 		swap_numbers(array, size, border, high);
 
 	return (border);
