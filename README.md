@@ -9,6 +9,8 @@ and prints it after each swap so we can see how the algorithm works.
 - `sort.h` : the `listint_t` struct and all the prototypes
 - `0-bubble_sort.c` : bubble sort
 - `0-O` : the Big O of bubble sort (best, average, worst case)
+- `1-insertion_sort_list.c` : insertion sort on a doubly linked list (it swaps the nodes)
+- `1-O` : the Big O of insertion sort
 
 ## How I compile
 

@@ -23,4 +23,8 @@ void print_list(const listint_t *list);
 /* task 0 */
 void bubble_sort(int *array, size_t size);
 
+/* task 1 */
+void swap_with_previous(listint_t **list, listint_t *node);
+void insertion_sort_list(listint_t **list);
+
 #endif
