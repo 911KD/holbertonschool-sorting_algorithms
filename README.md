@@ -13,6 +13,8 @@ and prints it after each swap so we can see how the algorithm works.
 - `1-O` : the Big O of insertion sort
 - `2-selection_sort.c` : selection sort
 - `2-O` : the Big O of selection sort
+- `3-quick_sort.c` : quick sort with the Lomuto partition (the pivot is the last number)
+- `3-O` : the Big O of quick sort
 
 ## How I compile
 

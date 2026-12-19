@@ -30,4 +30,10 @@ void insertion_sort_list(listint_t **list);
 /* task 2 */
 void selection_sort(int *array, size_t size);
 
+/* task 3 */
+void swap_numbers(int *array, size_t size, int first, int second);
+int lomuto_partition(int *array, size_t size, int low, int high);
+void quick_sort_part(int *array, size_t size, int low, int high);
+void quick_sort(int *array, size_t size);
+
 #endif
