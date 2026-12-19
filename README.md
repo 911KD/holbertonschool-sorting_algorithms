@@ -11,6 +11,8 @@ and prints it after each swap so we can see how the algorithm works.
 - `0-O` : the Big O of bubble sort (best, average, worst case)
 - `1-insertion_sort_list.c` : insertion sort on a doubly linked list (it swaps the nodes)
 - `1-O` : the Big O of insertion sort
+- `2-selection_sort.c` : selection sort
+- `2-O` : the Big O of selection sort
 
 ## How I compile
 

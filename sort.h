@@ -27,4 +27,7 @@ void bubble_sort(int *array, size_t size);
 void swap_with_previous(listint_t **list, listint_t *node);
 void insertion_sort_list(listint_t **list);
 
+/* task 2 */
+void selection_sort(int *array, size_t size);
+
 #endif
